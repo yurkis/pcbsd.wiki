@@ -22,12 +22,15 @@ Prototype implementation means working implementation without error handling and
 Main view
 
 ![main-screen](https://www.assembla.com/spaces/pcbsd-extras/documents/dYDJqythGr45qcacwqEsg8/download/dYDJqythGr45qcacwqEsg8) 
+
 ![mc2](http://www.assembla.com//spaces/pcbsd-extras/documents/boat3Ith0r44hcacwqjQYw/download/boat3Ith0r44hcacwqjQYw)
 
 Package update details
 
 ![pud1](http://www.assembla.com//spaces/pcbsd-extras/documents/aOi-qmthKr44FcacwqjQYw/download/aOi-qmthKr44FcacwqjQYw)
+
 ![pud2](http://www.assembla.com//spaces/pcbsd-extras/documents/aU0dMAthKr44JcacwqjQXA/download/aU0dMAthKr44JcacwqjQXA)
+
 ![pud3](http://www.assembla.com//spaces/pcbsd-extras/documents/a2MTtMthKr4590acwqEsg8/download/a2MTtMthKr4590acwqEsg8)
 
 PBI software update details
