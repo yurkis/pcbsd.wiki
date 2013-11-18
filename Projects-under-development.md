@@ -11,36 +11,17 @@ Planned features:
 
 (*) - will be added aftter release
 
-### Current status
-1. System update - not implemented (only "up to date" handling)
-2. Packages update - "check" prototype implementation, "update" not implemented
-3. PBI update - "check" and "update" prototype implementation
+### Current status (18.11.2013)
+1. System update - PC-BSD updates check only implemented (freebsd update check and any updates installation in not implemented)
+2. Packages update - "check" and "update" prototype is implemented
+3. PBI update - "check" and "update" prototype is implemented
 
 Prototype implementation means working implementation without error handling and with some amount of ugly code.
 
 ### Screenshots:
-Main view
+Seems like GitHub Wiki can't host images (only urls), so please see screenshots on my Assembla page
 
-![main-screen](https://www.assembla.com/spaces/pcbsd-extras/documents/dYDJqythGr45qcacwqEsg8/download/dYDJqythGr45qcacwqEsg8) 
-
-![mc2](http://www.assembla.com//spaces/pcbsd-extras/documents/boat3Ith0r44hcacwqjQYw/download/boat3Ith0r44hcacwqjQYw)
-
-Package update details
-
-![pud1](http://www.assembla.com//spaces/pcbsd-extras/documents/aOi-qmthKr44FcacwqjQYw/download/aOi-qmthKr44FcacwqjQYw)
-
-![pud2](http://www.assembla.com//spaces/pcbsd-extras/documents/aU0dMAthKr44JcacwqjQXA/download/aU0dMAthKr44JcacwqjQXA)
-
-![pud3](http://www.assembla.com//spaces/pcbsd-extras/documents/a2MTtMthKr4590acwqEsg8/download/a2MTtMthKr4590acwqEsg8)
-
-PBI software update details
-
-![pbid1](http://www.assembla.com//spaces/pcbsd-extras/documents/amhXoEthKr443cacwqEsg8/download/amhXoEthKr443cacwqEsg8)
-
-PBI software update process
-
-![pbiu](http://www.assembla.com//spaces/pcbsd-extras/documents/aBuPVythKr44kHacwqEsg8/download/aBuPVythKr44kHacwqEsg8)
-
+https://www.assembla.com/spaces/pcbsd-extras/wiki/PCBSD_Update_center
 
 
  
