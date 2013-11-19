@@ -2,7 +2,7 @@
 Planned features:
 * Check for updates and make updates to base system, packages and pbi application
 * Simpliest UI for users and additional info for experts
-* Detect if system should be restarted. If so display banner on my view with "Restart system" button
+* Detect if system should be restarted. If so display banner on main view with "Restart system" button
 * Select PC-BSD patchset ("pcbsd" or "test-pcbsd")
 * Warden support
 * Remote host via ssh support (*)
