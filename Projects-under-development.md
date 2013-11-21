@@ -12,12 +12,14 @@ Planned features:
 
 (*) - will be added aftter release
 
-### Current status (18.11.2013)
-1. System update - PC-BSD updates check only implemented (freebsd update check and any updates installation in not implemented)
+### Current status (21.11.2013)
+1. System update - PC-BSD updates check only implemented (system updates installation is not implemented)
 2. Packages update - "check" and "update" prototype is implemented
 3. PBI update - "check" and "update" prototype is implemented
 
 Prototype implementation means working implementation without error handling and with some amount of ugly code.
+
+So currently I have made all except **system updates installation process** and **Warden support**
 
 ### Screenshots:
 Seems like GitHub Wiki can't host images (only urls), so please see screenshots on my Assembla page
