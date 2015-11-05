@@ -37,21 +37,21 @@ First alpha release and first merge to main pc-bsd repo. Features:
 Detailed:
 
 pwrd:
-* Changing LCD backlight (done at 90%, need some last testing)
-* Collecting hardware related info (done at 90%, need some last testing)
-* Collecting status info (battery status, LCD backlight current level) (done at 90, need some last testing)
-* Notification subsystem (not started)
-* Profile manipulation (not started)
+* Changing LCD backlight **(done at 90%, need some last testing)**
+* Collecting hardware related info **(done at 90%, need some last testing)**
+* Collecting status info (battery status, LCD backlight current level) **(done at 90, need some last testing)**
+* Notification subsystem **(not started)**
+* Profile manipulation **(not started)**
 
 pwrcli:
-* displaying hardware related info, displaying current status (done)
-* changing LCD backlight level include relative (done)
+* displaying hardware related info, displaying current status **(done)**
+* changing LCD backlight level include relative **(done)**
 
 pc-power:
-* displaying current battery and power status (not started)
-* displaying battery hardware info (not started)
-* manipulating LCD brightness (not started)
-* displaying notifications (not started)
+* displaying current battery and power status **(not started)**
+* displaying battery hardware info **(not started)**
+* manipulating LCD brightness **(not started)**
+* displaying notifications **(not started)**
 
 ### Alpha1
 Planned features:
