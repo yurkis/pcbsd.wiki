@@ -19,7 +19,7 @@ All power control is profile based. User is able to set profiles for those state
 Main planned features:
 
 * Display battery info (hardware info like supplyer, capacity, etc and current state including predicted lifetime and system power consumption). Multiple batteries should be supported.
-* Control LCD backlight level (including optionally using intel_backlight port)
+* Control LCD backlight level (including optionally using intel_backlight port) Multiple backlights should be supported.
 * Set actions on system ACPI buttons. User will be able to set some action ("power off", "sleep" or "hibernate") for power button, sleep button or notebook lid close
 * Dynamic CPU frequency and sleep states changing (based on powerd code). Currently powerd has no external interface to change parameters dynamically, so (it is terrible!) I need to implement powerd functionality :(
 * Collect and display powe statistics (display battery rate and power consumption in time)
